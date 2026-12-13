@@ -1,0 +1,25 @@
+# Plan del nivel 1. ENEMIGO tipo columna fila_disparadora | ITEM tipo columna fila
+# El enemigo aparece cuando el borde superior de la camara alcanza 'fila'.
+ENEMIGO capullo 4 82
+ENEMIGO capullo 6 74
+ENEMIGO avispa 8 66
+ENEMIGO capullo 10 58
+ENEMIGO capullo 12 50
+ENEMIGO avispa 3 42
+ENEMIGO capullo 5 34
+ENEMIGO capullo 7 26
+ENEMIGO avispa 9 18
+ENEMIGO capullo 11 10
+ITEM petalo 9 96
+ITEM petalo 5 90
+ITEM petalo 9 84
+ITEM cristal 8 78
+ITEM petalo 5 72
+ITEM petalo 8 66
+ITEM petalo 10 54
+ITEM cristal 4 48
+ITEM petalo 2 42
+ITEM petalo 9 36
+ITEM petalo 8 24
+ITEM cristal 7 12
+ITEM vida 7 64

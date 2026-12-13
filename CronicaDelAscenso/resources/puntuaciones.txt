@@ -1,0 +1,11 @@
+# Top 10 - Cronica del Ascenso (nombre;puntos)
+Aurora;9000
+Petunia;7500
+Lirio;6000
+Brisa;4800
+Trebol;3600
+Zinnia;2600
+Camelia;1800
+Nimbo;1100
+Rocio;600
+Margarita;300

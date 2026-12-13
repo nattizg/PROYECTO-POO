@@ -1,0 +1,11 @@
+# Top 10 - Cronica del Ascenso (nombre;puntos)
+Lyra;4914
+Lyra;3851
+Lyra;3611
+Lyra;1976
+Lyra;1972
+Lyra;1969
+Lyra;1930
+Lyra;1872
+nat;1816
+Lyra;1810
